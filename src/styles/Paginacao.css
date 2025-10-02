@@ -1,0 +1,54 @@
+.paginacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 3rem auto;
+  flex-wrap: wrap;
+  padding: 0 1rem;
+}
+
+.paginacao-botao,
+.paginacao-numero {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: white;
+  color: #333;
+}
+
+.paginacao-botao:hover:not(:disabled),
+.paginacao-numero:hover {
+  background: #f5f5f5;
+}
+
+.paginacao-botao:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.paginacao-numero.ativo {
+  background: #333;
+  color: white;
+  border-color: #333;
+}
+
+.paginacao-reticencias {
+  color: white;
+  font-weight: 600;
+  padding: 0 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .paginacao {
+    gap: 0.3rem;
+  }
+  
+  .paginacao-botao,
+  .paginacao-numero {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+

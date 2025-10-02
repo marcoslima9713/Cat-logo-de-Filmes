@@ -1,0 +1,234 @@
+.erro-mensagem {
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.erro-mensagem.aviso {
+  background: #fff3cd;
+  border-color: #ffeaa7;
+}
+
+.erro-mensagem.info {
+  background: #d1ecf1;
+  border-color: #bee5eb;
+}
+
+.erro-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.erro-icone-texto {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  flex: 1;
+}
+
+.erro-icone {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.erro-conteudo {
+  flex: 1;
+}
+
+.erro-titulo {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #721c24;
+}
+
+.erro-mensagem.aviso .erro-titulo {
+  color: #856404;
+}
+
+.erro-mensagem.info .erro-titulo {
+  color: #0c5460;
+}
+
+.erro-descricao {
+  margin: 0;
+  color: #721c24;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.erro-mensagem.aviso .erro-descricao {
+  color: #856404;
+}
+
+.erro-mensagem.info .erro-descricao {
+  color: #0c5460;
+}
+
+.erro-expandir {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #721c24;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.erro-expandir:hover {
+  background: rgba(114, 28, 36, 0.1);
+}
+
+.erro-mensagem.aviso .erro-expandir {
+  color: #856404;
+}
+
+.erro-mensagem.aviso .erro-expandir:hover {
+  background: rgba(133, 100, 4, 0.1);
+}
+
+.erro-mensagem.info .erro-expandir {
+  color: #0c5460;
+}
+
+.erro-mensagem.info .erro-expandir:hover {
+  background: rgba(12, 84, 96, 0.1);
+}
+
+.erro-detalhes {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(114, 28, 36, 0.2);
+}
+
+.erro-mensagem.aviso .erro-detalhes {
+  border-top-color: rgba(133, 100, 4, 0.2);
+}
+
+.erro-mensagem.info .erro-detalhes {
+  border-top-color: rgba(12, 84, 96, 0.2);
+}
+
+.erro-sugestoes h4 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #721c24;
+}
+
+.erro-mensagem.aviso .erro-sugestoes h4 {
+  color: #856404;
+}
+
+.erro-mensagem.info .erro-sugestoes h4 {
+  color: #0c5460;
+}
+
+.erro-sugestoes ul {
+  margin: 0 0 1.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.erro-sugestoes li {
+  margin-bottom: 0.5rem;
+  color: #721c24;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.erro-mensagem.aviso .erro-sugestoes li {
+  color: #856404;
+}
+
+.erro-mensagem.info .erro-sugestoes li {
+  color: #0c5460;
+}
+
+.erro-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.erro-botao-tentar {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.erro-botao-tentar:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.erro-mensagem.aviso .erro-botao-tentar {
+  background: #ffc107;
+  color: #212529;
+}
+
+.erro-mensagem.aviso .erro-botao-tentar:hover {
+  background: #e0a800;
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.3);
+}
+
+.erro-mensagem.info .erro-botao-tentar {
+  background: #17a2b8;
+  color: white;
+}
+
+.erro-mensagem.info .erro-botao-tentar:hover {
+  background: #138496;
+  box-shadow: 0 4px 8px rgba(23, 162, 184, 0.3);
+}
+
+@media (max-width: 768px) {
+  .erro-mensagem {
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+  
+  .erro-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .erro-icone-texto {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .erro-icone {
+    font-size: 1.2rem;
+  }
+  
+  .erro-titulo {
+    font-size: 1.1rem;
+  }
+  
+  .erro-acoes {
+    justify-content: center;
+  }
+  
+  .erro-botao-tentar {
+    width: 100%;
+    justify-content: center;
+  }
+}
